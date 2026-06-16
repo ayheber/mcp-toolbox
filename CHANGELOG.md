@@ -1,5 +1,32 @@
 # Changelog
 
+## [1.5.0](https://github.com/googleapis/mcp-toolbox/compare/v1.4.0...v1.5.0) (2026-06-16)
+
+
+### Features
+
+* **ci:** Automate npm publishing via OSS Exit Gate ([#3391](https://github.com/googleapis/mcp-toolbox/issues/3391)) ([5b2845d](https://github.com/googleapis/mcp-toolbox/commit/5b2845da6f6b0ad646ea2cf8862a27af64843145))
+* **ci:** Automate PyPI publishing via OSS Exit Gate ([#3430](https://github.com/googleapis/mcp-toolbox/issues/3430)) ([8ff5668](https://github.com/googleapis/mcp-toolbox/commit/8ff56686b9c1ec2094aefc4e90912bd0a3e34aa7))
+* **server:** Add support for toolset filtering in prebuilt CLI flag ([#3245](https://github.com/googleapis/mcp-toolbox/issues/3245)) ([7cc4f65](https://github.com/googleapis/mcp-toolbox/commit/7cc4f65a8e767e0da37cf21f0ff2568b38d32b8e))
+* **skills:** Generate skills offline without live source connections ([#3388](https://github.com/googleapis/mcp-toolbox/issues/3388)) ([4c860b6](https://github.com/googleapis/mcp-toolbox/commit/4c860b66b03f0ebf86205e73cd8521ad90ccebe4))
+* **skills:** Tolerate missing env vars during offline skills-generate ([#3399](https://github.com/googleapis/mcp-toolbox/issues/3399)) ([ea5d3e5](https://github.com/googleapis/mcp-toolbox/commit/ea5d3e5b9e60bf808e10d21b522954d76f7741b6))
+* **tools/bigquery:** Add per tool query label in BigQuery jobs ([#1975](https://github.com/googleapis/mcp-toolbox/issues/1975)) ([3f6a49f](https://github.com/googleapis/mcp-toolbox/commit/3f6a49f93116b8805e5082916f1babf39e6da749))
+* **tools:** Decouple tool initialization from sources ([#3355](https://github.com/googleapis/mcp-toolbox/issues/3355)) ([32a24e3](https://github.com/googleapis/mcp-toolbox/commit/32a24e35b5bf107bcf5e89af2a9b7af3740747ee))
+
+
+### Bug Fixes
+
+* Bound MCP HTTP body size ([#3216](https://github.com/googleapis/mcp-toolbox/issues/3216)) ([d4f4342](https://github.com/googleapis/mcp-toolbox/commit/d4f434251392fb597779a90a12c63d21533ea187)), closes [#3103](https://github.com/googleapis/mcp-toolbox/issues/3103)
+* **ci:** Write npm .npmrc to $HOME and pass --registry to npm publish ([#3431](https://github.com/googleapis/mcp-toolbox/issues/3431)) ([f02dbab](https://github.com/googleapis/mcp-toolbox/commit/f02dbab5ae98388dc77485c539f1259a066a944a))
+* **deps:** Bump fast-uri to 3.1.2 to fix path normalization bypass ([#3425](https://github.com/googleapis/mcp-toolbox/issues/3425)) ([6ff34e4](https://github.com/googleapis/mcp-toolbox/commit/6ff34e43c531f20a7a5bf71a5c7c88702aa31cf7))
+* **deps:** Bump picomatch to 2.3.2 to fix regex method injection ([#3426](https://github.com/googleapis/mcp-toolbox/issues/3426)) ([e4e1300](https://github.com/googleapis/mcp-toolbox/commit/e4e13009d5a15e2a95ba95cd8c3a6db330ab8586))
+* **deps:** Bump picomatch to 4.0.4 to fix regex method injection ([#3429](https://github.com/googleapis/mcp-toolbox/issues/3429)) ([e40b70f](https://github.com/googleapis/mcp-toolbox/commit/e40b70f9f95a189ff9bc3cb43da2793206b13d1f))
+* Escape delimiter characters in applyEscape to prevent SQL injection ([#2811](https://github.com/googleapis/mcp-toolbox/issues/2811)) ([932519a](https://github.com/googleapis/mcp-toolbox/commit/932519a9551861bf5f18787dc43b20d06350343f))
+* **prebuilt/alloydb-omni:** Require password env var explicitly ([#3398](https://github.com/googleapis/mcp-toolbox/issues/3398)) ([fcbe3e7](https://github.com/googleapis/mcp-toolbox/commit/fcbe3e70d3d4e671e97e424187dba907d7c5b10b))
+* **source/dataplex,source/datalineage:** Specify cloud-platform scope for default credentials ([#3376](https://github.com/googleapis/mcp-toolbox/issues/3376)) ([13e8c36](https://github.com/googleapis/mcp-toolbox/commit/13e8c364de6fa598f1864134eff5b756340c8358))
+* **tool/mysql-get-query-plan:** Prevent query execution bypass and statement injection ([#3235](https://github.com/googleapis/mcp-toolbox/issues/3235)) ([7ed1e7b](https://github.com/googleapis/mcp-toolbox/commit/7ed1e7b88c0a19ba36ac90824966607f828ee576))
+* Update escape in bigquery_integration_test.go ([#3392](https://github.com/googleapis/mcp-toolbox/issues/3392)) ([6392824](https://github.com/googleapis/mcp-toolbox/commit/63928241a51fd87112a206ff9f3c265dceaee948))
+
 ## [1.4.0](https://github.com/googleapis/mcp-toolbox/compare/v1.3.0...v1.4.0) (2026-06-04)
 
 
